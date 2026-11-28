@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T07:59:00+00:00",
+  "generated": "2026-11-28T17:38:12+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -88,7 +88,7 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 889,
+      "found": 888,
       "kept": 14,
       "error": ""
     },
@@ -116,7 +116,7 @@
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 56,
+      "found": 55,
       "kept": 0,
       "error": ""
     },
