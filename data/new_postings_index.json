@@ -1,7 +1,40 @@
 {
-  "generated": "2026-12-01T05:52:29+00:00",
+  "generated": "2026-12-02T02:56:37+00:00",
   "window_days": 2,
   "postings": [
+    {
+      "company": "Airbnb",
+      "title": "Legal Intern, General Counsel",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
+      "source": "greenhouse",
+      "posted": "2026-12-01",
+      "key": "airbnb_legal-intern-general-counsel_united-states_9e928e",
+      "first_seen": "2026-12-02",
+      "suspicious": false
+    },
+    {
+      "company": "Airbnb",
+      "title": "Legal Intern, Privacy",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+      "source": "greenhouse",
+      "posted": "2026-12-01",
+      "key": "airbnb_legal-intern-privacy_united-states_0db578",
+      "first_seen": "2026-12-02",
+      "suspicious": false
+    },
+    {
+      "company": "Airbnb",
+      "title": "Legal Intern, Tax",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
+      "source": "greenhouse",
+      "posted": "2026-12-01",
+      "key": "airbnb_legal-intern-tax_united-states_4bb79d",
+      "first_seen": "2026-12-02",
+      "suspicious": false
+    },
     {
       "company": "Snowflake",
       "title": "Sales Development Intern (Summer 2027, Denver) ",
