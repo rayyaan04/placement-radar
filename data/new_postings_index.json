@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T02:56:37+00:00",
+  "generated": "2026-12-03T02:35:40+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -8,7 +8,7 @@
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
       "source": "greenhouse",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "key": "airbnb_legal-intern-general-counsel_united-states_9e928e",
       "first_seen": "2026-12-02",
       "suspicious": false
@@ -19,7 +19,7 @@
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
       "source": "greenhouse",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "key": "airbnb_legal-intern-privacy_united-states_0db578",
       "first_seen": "2026-12-02",
       "suspicious": false
@@ -30,42 +30,31 @@
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
       "source": "greenhouse",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "key": "airbnb_legal-intern-tax_united-states_4bb79d",
       "first_seen": "2026-12-02",
       "suspicious": false
     },
     {
       "company": "Snowflake",
-      "title": "Sales Development Intern (Summer 2027, Denver) ",
+      "title": "Sales Development Representative Intern (Summer 2027, Toronto) ",
+      "location": "CA-Ontario-Toronto",
+      "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221",
+      "source": "ashby",
+      "posted": "2026-11-30",
+      "key": "snowflake_sales-development-representative-intern-summer-2027-toronto_ca-ontario-toronto_0cce29",
+      "first_seen": "2026-12-03",
+      "suspicious": false
+    },
+    {
+      "company": "Snowflake",
+      "title": "Sales Development Representative Intern (Summer 2027, Denver) ",
       "location": "US-CO-Denver",
       "url": "https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751",
       "source": "ashby",
       "posted": "2026-11-30",
-      "key": "snowflake_sales-development-intern-summer-2027-denver_us-co-denver_595e6d",
-      "first_seen": "2026-12-01",
-      "suspicious": false
-    },
-    {
-      "company": "Snowflake",
-      "title": "Sales Development Representative Intern (Summer 2027, Atlanta)",
-      "location": "US-GA-Atlanta",
-      "url": "https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b",
-      "source": "ashby",
-      "posted": "2026-11-30",
-      "key": "snowflake_sales-development-representative-intern-summer-2027-atlanta_us-ga-atlanta_4c4f79",
-      "first_seen": "2026-12-01",
-      "suspicious": false
-    },
-    {
-      "company": "Snowflake",
-      "title": "Sales Development Representative Intern (Summer 2027, Menlo Park)",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/238cc719-39fe-4dc6-91b1-0f086c9736af",
-      "source": "ashby",
-      "posted": "2026-11-30",
-      "key": "snowflake_sales-development-representative-intern-summer-2027-menlo-pa_us-ca-menlo-park_6370a3",
-      "first_seen": "2026-12-01",
+      "key": "snowflake_sales-development-representative-intern-summer-2027-denver_us-co-denver_e7c5db",
+      "first_seen": "2026-12-03",
       "suspicious": false
     }
   ]
