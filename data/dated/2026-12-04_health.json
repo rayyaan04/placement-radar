@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04T14:59:59+00:00",
+  "generated": "2026-12-04T22:34:45+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 652,
+      "found": 663,
       "kept": 0,
       "error": ""
     },
@@ -18,28 +18,28 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 538,
+      "found": 539,
       "kept": 3,
       "error": ""
     },
     {
       "company": "Jane Street",
       "platform": "greenhouse",
-      "found": 222,
+      "found": 223,
       "kept": 0,
       "error": ""
     },
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 143,
+      "found": 142,
       "kept": 14,
       "error": ""
     },
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 146,
+      "found": 147,
       "kept": 16,
       "error": ""
     },
@@ -60,42 +60,42 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 200,
+      "found": 202,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Spotify",
       "platform": "lever",
-      "found": 106,
-      "kept": 0,
+      "found": 110,
+      "kept": 5,
       "error": ""
     },
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 884,
+      "found": 883,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 757,
+      "found": 750,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 858,
-      "kept": 14,
+      "found": 848,
+      "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 389,
+      "found": 391,
       "kept": 5,
       "error": ""
     },
@@ -109,21 +109,21 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 427,
+      "found": 433,
       "kept": 6,
       "error": ""
     },
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 65,
+      "found": 66,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Ocado Technology",
       "platform": "greenhouse",
-      "found": 62,
+      "found": 60,
       "kept": 0,
       "error": ""
     },
@@ -144,7 +144,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 395,
+      "found": 399,
       "kept": 11,
       "error": ""
     }
