@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T22:34:45+00:00",
+  "generated": "2026-12-05T07:58:51+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -55,28 +55,6 @@
       "posted": "2026-11-30",
       "key": "spotify_2027-summer-internship-research-scientist-phd-personalizatio_stockholm_12f94c",
       "first_seen": "2026-12-04",
-      "suspicious": false
-    },
-    {
-      "company": "Snowflake",
-      "title": "Sales Development Representative Intern (Summer 2027, Toronto) ",
-      "location": "CA-Ontario-Toronto",
-      "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221",
-      "source": "ashby",
-      "posted": "2026-11-30",
-      "key": "snowflake_sales-development-representative-intern-summer-2027-toronto_ca-ontario-toronto_0cce29",
-      "first_seen": "2026-12-03",
-      "suspicious": false
-    },
-    {
-      "company": "Snowflake",
-      "title": "Sales Development Representative Intern (Summer 2027, Denver) ",
-      "location": "US-CO-Denver",
-      "url": "https://jobs.ashbyhq.com/snowflake/cb223c52-94cb-49b4-bb7d-bbf60200c751",
-      "source": "ashby",
-      "posted": "2026-11-30",
-      "key": "snowflake_sales-development-representative-intern-summer-2027-denver_us-co-denver_e7c5db",
-      "first_seen": "2026-12-03",
       "suspicious": false
     }
   ]
