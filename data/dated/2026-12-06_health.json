@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T07:47:40+00:00",
+  "generated": "2026-12-06T17:58:36+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 539,
+      "found": 540,
       "kept": 3,
       "error": ""
     },
@@ -88,7 +88,7 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 846,
+      "found": 845,
       "kept": 13,
       "error": ""
     },
@@ -102,7 +102,7 @@
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 401,
+      "found": 402,
       "kept": 9,
       "error": ""
     },
