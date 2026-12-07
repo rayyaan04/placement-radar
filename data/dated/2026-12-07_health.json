@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-07T00:21:39+00:00",
+  "generated": "2026-12-07T13:46:16+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 666,
+      "found": 672,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 191,
+      "found": 192,
       "kept": 9,
       "error": ""
     },
@@ -32,15 +32,15 @@
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 142,
-      "kept": 14,
+      "found": 141,
+      "kept": 12,
       "error": ""
     },
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 146,
-      "kept": 16,
+      "found": 142,
+      "kept": 15,
       "error": ""
     },
     {
@@ -67,35 +67,35 @@
     {
       "company": "Spotify",
       "platform": "lever",
-      "found": 110,
+      "found": 109,
       "kept": 5,
       "error": ""
     },
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 884,
+      "found": 886,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 751,
+      "found": 749,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 845,
+      "found": 840,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 392,
+      "found": 390,
       "kept": 5,
       "error": ""
     },
@@ -109,28 +109,28 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 432,
+      "found": 429,
       "kept": 6,
       "error": ""
     },
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 66,
+      "found": 65,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Ocado Technology",
       "platform": "greenhouse",
-      "found": 60,
+      "found": 58,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Rockstar Games",
       "platform": "greenhouse",
-      "found": 15,
+      "found": 14,
       "kept": 0,
       "error": ""
     },
