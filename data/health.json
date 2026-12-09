@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-09T05:54:43+00:00",
+  "generated": "2026-12-09T21:17:56+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 681,
+      "found": 684,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 184,
+      "found": 183,
       "kept": 9,
       "error": ""
     },
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 540,
+      "found": 543,
       "kept": 3,
       "error": ""
     },
     {
       "company": "Jane Street",
       "platform": "greenhouse",
-      "found": 223,
+      "found": 222,
       "kept": 0,
       "error": ""
     },
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 141,
+      "found": 140,
       "kept": 9,
       "error": ""
     },
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 203,
+      "found": 194,
       "kept": 0,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 881,
+      "found": 879,
       "kept": 0,
       "error": ""
     },
@@ -88,35 +88,35 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 819,
+      "found": 820,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 396,
+      "found": 390,
       "kept": 5,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 402,
+      "found": 399,
       "kept": 9,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 435,
+      "found": 441,
       "kept": 6,
       "error": ""
     },
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 65,
+      "found": 69,
       "kept": 0,
       "error": ""
     },
@@ -144,7 +144,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 418,
+      "found": 413,
       "kept": 10,
       "error": ""
     }
