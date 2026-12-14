@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T09:09:02+00:00",
+  "generated": "2026-12-14T01:04:43+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 551,
+      "found": 553,
       "kept": 3,
       "error": ""
     },
@@ -81,14 +81,14 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 732,
+      "found": 730,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 802,
+      "found": 801,
       "kept": 13,
       "error": ""
     },
@@ -109,7 +109,7 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 450,
+      "found": 448,
       "kept": 5,
       "error": ""
     },
