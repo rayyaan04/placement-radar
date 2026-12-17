@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T17:57:18+00:00",
+  "generated": "2026-12-17T22:13:26+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 719,
+      "found": 721,
       "kept": 0,
       "error": ""
     },
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 556,
+      "found": 553,
       "kept": 3,
       "error": ""
     },
@@ -39,7 +39,7 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 132,
+      "found": 133,
       "kept": 13,
       "error": ""
     },
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 180,
+      "found": 177,
       "kept": 0,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 896,
+      "found": 883,
       "kept": 0,
       "error": ""
     },
@@ -88,8 +88,8 @@
     {
       "company": "Salesforce",
       "platform": "workday",
-      "found": 47,
-      "kept": 2,
+      "found": 46,
+      "kept": 1,
       "error": ""
     },
     {
@@ -151,42 +151,42 @@
     {
       "company": "eBay",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs"
+      "found": 44,
+      "kept": 3,
+      "error": ""
     },
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 740,
-      "kept": 18,
+      "found": 743,
+      "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 772,
+      "found": 765,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 403,
+      "found": 404,
       "kept": 5,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 403,
+      "found": 408,
       "kept": 9,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 453,
+      "found": 449,
       "kept": 5,
       "error": ""
     },
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 408,
+      "found": 405,
       "kept": 9,
       "error": ""
     }
