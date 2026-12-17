@@ -1,0 +1,215 @@
+{
+  "generated": "2026-12-17T02:04:48+00:00",
+  "window_days": 2,
+  "postings": [
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Slack Research, PhD",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-slack-research-phd_california-san-francisco_322876",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Finance Operations Associate",
+      "location": "2 Locations",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-finance-operations-associate_2-locations_e85430",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "Salesforce",
+      "title": "Data Analyst Interns",
+      "location": "France - Paris",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_data-analyst-interns_france-paris_29665d",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Intern",
+      "location": "Bengaluru, Karnātaka, India",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bengaluru-Karntaka-India/Intern_1211844",
+      "source": "workday",
+      "posted": "Posted 6 Days Ago",
+      "key": "hpe_intern_bengaluru_c087c0",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Sales Intern",
+      "location": "2 Locations",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/London-London-United-Kingdom/Sales-Intern_1216754",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "hpe_sales-intern_2-locations_9c3ce9",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "PhD Research Intern",
+      "location": "Milpitas, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Milpitas-California-United-States-of-America/PhD-Research-Intern_1213426",
+      "source": "workday",
+      "posted": "Posted 22 Days Ago",
+      "key": "hpe_phd-research-intern_milpitas_8e1504",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "ASIC Engineer Intern",
+      "location": "Sunnyvale, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Sunnyvale-California-United-States-of-America/ASIC-Engineer-Intern_1216555",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_asic-engineer-intern_sunnyvale_b9990a",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Document Control Intern",
+      "location": "Heredia, Heredia, Costa Rica",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Heredia-Heredia-Costa-Rica/Document-Control-Intern_1210991",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_document-control-intern_heredia_7528d0",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Financial Pricing Intern",
+      "location": "Chippewa Falls, Wisconsin, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Financial-Pricing-Intern_1213395",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_financial-pricing-intern_chippewa-falls_bb9c0e",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Technology Consulting Intern",
+      "location": "Ariana, Ariana, Tunisia",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Ariana-Ariana-Tunisia/Technology-Consulting-Intern_1216281",
+      "source": "workday",
+      "posted": "Posted 29 Days Ago",
+      "key": "hpe_technology-consulting-intern_ariana_d4085b",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Network Engineering Intern",
+      "location": "San Juan, Puerto Rico, Puerto Rico",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/San-Juan-Puerto-Rico-Puerto-Rico/Network-Engineering-Intern_1218251",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_network-engineering-intern_san-juan_803db4",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "DevOps Intern (Undergraduate)",
+      "location": "Bolzano Vicentino, Vicenza, Italy",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Bolzano-Vicentino-Vicenza-Italy/DevOps-Intern--Undergraduate-_1213976",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_devops-intern-undergraduate_bolzano-vicentino_60ba39",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Technical Project Management Intern - Placement Year",
+      "location": "Winnersh, Berkshire, United Kingdom",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Sales-Intern---Unstructured-Storage_1216186",
+      "source": "workday",
+      "posted": "Posted 9 Days Ago",
+      "key": "hpe_technical-project-management-intern-placement-year_winnersh_5b5161",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Solutions Intern - Advisory & Professional Services",
+      "location": "Winnersh, Berkshire, United Kingdom",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768",
+      "source": "workday",
+      "posted": "Posted 20 Days Ago",
+      "key": "hpe_solutions-intern-advisory-professional-services_winnersh_d5c0f0",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Enterprise Architect Intern",
+      "location": "Winnersh, Berkshire, United Kingdom",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773",
+      "source": "workday",
+      "posted": "Posted 20 Days Ago",
+      "key": "hpe_enterprise-architect-intern_winnersh_c55718",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Sales & Business Development Intern - Spanish Speaker",
+      "location": "3 Locations",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Business-Development-Intern---Spanish-Portuguese-Speaker_1216772",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "hpe_sales-business-development-intern-spanish-speaker_3-locations_537dea",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Business Cloud Intern",
+      "location": "Winnersh, Berkshire, United Kingdom",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Interns_1216748",
+      "source": "workday",
+      "posted": "Posted 28 Days Ago",
+      "key": "hpe_business-cloud-intern_winnersh_ca706b",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Pre-Sales Intern",
+      "location": "3 Locations",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Manchester-Lancashire-United-Kingdom/Pre-Sales-Intern_1216775",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "hpe_pre-sales-intern_3-locations_965131",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Global Partner Marketing Internship",
+      "location": "Winnersh, Berkshire, United Kingdom",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Global-Partner-Marketing-Internship_1219571",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "hpe_global-partner-marketing-internship_winnersh_8f4208",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    }
+  ]
+}
