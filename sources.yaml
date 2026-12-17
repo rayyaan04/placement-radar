@@ -57,17 +57,17 @@
   tenant: crowdstrike
   site: crowdstrikecareers
 - company: Visa
- platform: workday
- host: visa.wd5.myworkdayjobs.com
- tenant: visa
- site: Visa_Early_Careers
+  platform: workday
+  host: visa.wd5.myworkdayjobs.com
+  tenant: visa
+  site: Visa_Early_Careers
 - company: Intel
   platform: workday
   host: intel.wd1.myworkdayjobs.com
   tenant: intel
   site: External
 - company: Adobe
- platform: workday
+  platform: workday
   host: adobe.wd5.myworkdayjobs.com
   tenant: adobe
   site: external_experienced
