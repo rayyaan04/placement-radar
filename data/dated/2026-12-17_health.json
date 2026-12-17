@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-17T02:04:48+00:00",
+  "generated": "2026-12-17T10:01:22+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 720,
+      "found": 719,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 177,
+      "found": 176,
       "kept": 9,
       "error": ""
     },
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 559,
+      "found": 554,
       "kept": 3,
       "error": ""
     },
@@ -32,15 +32,15 @@
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 138,
+      "found": 137,
       "kept": 9,
       "error": ""
     },
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 134,
-      "kept": 15,
+      "found": 132,
+      "kept": 13,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 902,
+      "found": 898,
       "kept": 0,
       "error": ""
     },
@@ -123,30 +123,30 @@
     {
       "company": "PayPal",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+      "found": 44,
+      "kept": 8,
+      "error": ""
     },
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+      "found": 41,
+      "kept": 3,
+      "error": ""
     },
     {
       "company": "HPE",
       "platform": "workday",
-      "found": 78,
-      "kept": 55,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
     },
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 0,
+      "found": 2,
       "kept": 0,
-      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+      "error": ""
     },
     {
       "company": "eBay",
@@ -158,35 +158,35 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 738,
+      "found": 737,
       "kept": 18,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 778,
+      "found": 771,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 400,
+      "found": 402,
       "kept": 5,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 396,
+      "found": 398,
       "kept": 9,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 448,
+      "found": 449,
       "kept": 4,
       "error": ""
     },
@@ -200,7 +200,7 @@
     {
       "company": "Ocado Technology",
       "platform": "greenhouse",
-      "found": 57,
+      "found": 55,
       "kept": 0,
       "error": ""
     },
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 406,
+      "found": 408,
       "kept": 9,
       "error": ""
     }
