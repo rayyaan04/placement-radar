@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:01:22+00:00",
+  "generated": "2026-12-17T17:57:18+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -25,68 +25,13 @@
       "suspicious": false
     },
     {
-      "company": "Salesforce",
-      "title": "Data Analyst Interns",
-      "location": "France - Paris",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
-      "source": "workday",
-      "posted": "Posted Yesterday",
-      "key": "salesforce_data-analyst-interns_france-paris_29665d",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "PayPal",
-      "title": "Cybersecurity Risk Intern",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Sydney-New-South-Wales-Australia/Cybersecurity-Risk-Intern_R0138787",
-      "source": "workday",
-      "posted": "Posted 10 Days Ago",
-      "key": "paypal_cybersecurity-risk-intern_sydney_7bbdf5",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "PayPal",
-      "title": "Data Science Intern",
-      "location": "Chennai, Tamil Nadu, India",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago",
-      "key": "paypal_data-science-intern_chennai_aa196f",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "PayPal",
-      "title": "PaaS AI Infrastructure & Agents Intern",
-      "location": "Beijing, China",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820",
-      "source": "workday",
-      "posted": "Posted 14 Days Ago",
-      "key": "paypal_paas-ai-infrastructure-agents-intern_beijing_f72313",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Athens, Greece",
-      "location": "Athens, Greece",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1",
-      "source": "workday",
-      "posted": "Posted Today",
-      "key": "mastercard_associate-consultant-intern-summer-2027-athens-greece_athens_7dbe77",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Budapest, Hungary",
-      "location": "Budapest, Hungary",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago",
-      "key": "mastercard_associate-consultant-intern-summer-2027-budapest-hungary_budapest_5926cb",
+      "company": "MongoDB",
+      "title": "2027 - Legal Intern, Dublin",
+      "location": "Dublin",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "source": "greenhouse",
+      "posted": "2026-12-17",
+      "key": "mongodb_2027-legal-intern-dublin_dublin_223e99",
       "first_seen": "2026-12-17",
       "suspicious": false
     }
