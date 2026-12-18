@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-18T12:58:07+00:00",
+  "generated": "2026-12-18T19:49:42+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 719,
+      "found": 722,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 180,
+      "found": 184,
       "kept": 9,
       "error": ""
     },
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 557,
+      "found": 561,
       "kept": 3,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 892,
+      "found": 903,
       "kept": 0,
       "error": ""
     },
@@ -89,7 +89,7 @@
       "company": "Salesforce",
       "platform": "workday",
       "found": 46,
-      "kept": 1,
+      "kept": 0,
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+      "found": 42,
+      "kept": 3,
+      "error": ""
     },
     {
       "company": "HPE",
@@ -158,42 +158,42 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 741,
+      "found": 744,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 752,
+      "found": 748,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 401,
-      "kept": 5,
+      "found": 393,
+      "kept": 4,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 405,
+      "found": 396,
       "kept": 9,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 450,
+      "found": 455,
       "kept": 5,
       "error": ""
     },
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 62,
+      "found": 58,
       "kept": 0,
       "error": ""
     },

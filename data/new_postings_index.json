@@ -1,15 +1,26 @@
 {
-  "generated": "2026-12-18T12:58:07+00:00",
+  "generated": "2026-12-18T19:49:42+00:00",
   "window_days": 2,
   "postings": [
     {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Slack Research, PhD",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+      "company": "Mastercard",
+      "title": "Associate Consultant Intern, Summer 2027 – Athens, Greece",
+      "location": "Athens, Greece",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1",
       "source": "workday",
-      "posted": "Posted 2 Days Ago",
-      "key": "salesforce_summer-2027-intern-slack-research-phd_california-san-francisco_322876",
+      "posted": "Posted Yesterday",
+      "key": "mastercard_associate-consultant-intern-summer-2027-athens-greece_athens_7dbe77",
+      "first_seen": "2026-12-17",
+      "suspicious": false
+    },
+    {
+      "company": "Mastercard",
+      "title": "Associate Consultant Intern, Summer 2027 – Budapest, Hungary",
+      "location": "Budapest, Hungary",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago",
+      "key": "mastercard_associate-consultant-intern-summer-2027-budapest-hungary_budapest_5926cb",
       "first_seen": "2026-12-17",
       "suspicious": false
     },
