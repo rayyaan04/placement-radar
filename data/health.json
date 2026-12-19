@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-18T19:49:42+00:00",
+  "generated": "2026-12-19T00:38:50+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 722,
+      "found": 728,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 184,
+      "found": 189,
       "kept": 9,
       "error": ""
     },
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 561,
+      "found": 560,
       "kept": 3,
       "error": ""
     },
@@ -39,8 +39,8 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 135,
-      "kept": 13,
+      "found": 131,
+      "kept": 11,
       "error": ""
     },
     {
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 176,
+      "found": 174,
       "kept": 0,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 903,
+      "found": 909,
       "kept": 0,
       "error": ""
     },
@@ -89,7 +89,7 @@
       "company": "Salesforce",
       "platform": "workday",
       "found": 46,
-      "kept": 0,
+      "kept": 1,
       "error": ""
     },
     {
@@ -130,9 +130,9 @@
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 42,
-      "kept": 3,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "company": "HPE",
@@ -158,28 +158,28 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 744,
+      "found": 742,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 748,
+      "found": 746,
       "kept": 13,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 393,
+      "found": 392,
       "kept": 4,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 396,
+      "found": 388,
       "kept": 9,
       "error": ""
     },
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 402,
+      "found": 404,
       "kept": 9,
       "error": ""
     }

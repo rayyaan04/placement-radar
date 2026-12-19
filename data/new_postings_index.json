@@ -1,38 +1,16 @@
 {
-  "generated": "2026-12-18T19:49:42+00:00",
+  "generated": "2026-12-19T00:38:50+00:00",
   "window_days": 2,
   "postings": [
     {
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Athens, Greece",
-      "location": "Athens, Greece",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product & Program Management",
+      "location": "2 Locations",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808-1",
       "source": "workday",
-      "posted": "Posted Yesterday",
-      "key": "mastercard_associate-consultant-intern-summer-2027-athens-greece_athens_7dbe77",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern, Summer 2027 – Budapest, Hungary",
-      "location": "Budapest, Hungary",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Budapest-Hungary/Associate-Consultant-Intern--Summer-2027---Budapest--Hungary_R-287696-1",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago",
-      "key": "mastercard_associate-consultant-intern-summer-2027-budapest-hungary_budapest_5926cb",
-      "first_seen": "2026-12-17",
-      "suspicious": false
-    },
-    {
-      "company": "Stripe",
-      "title": "Finance & Strategy Intern",
-      "location": "San Francisco, New York",
-      "url": "https://stripe.com/jobs/search?gh_jid=8496305",
-      "source": "greenhouse",
-      "posted": "2026-12-17",
-      "key": "stripe_finance-strategy-intern_san-francisco_ba6237",
-      "first_seen": "2026-12-17",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-product-program-management_2-locations_955661",
+      "first_seen": "2026-12-19",
       "suspicious": false
     },
     {
@@ -44,17 +22,6 @@
       "posted": "2026-12-18",
       "key": "doordash_product-design-intern-summer-2027_new-york-city_983c74",
       "first_seen": "2026-12-18",
-      "suspicious": false
-    },
-    {
-      "company": "MongoDB",
-      "title": "2027 - Legal Intern, Dublin",
-      "location": "Dublin",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
-      "source": "greenhouse",
-      "posted": "2026-12-17",
-      "key": "mongodb_2027-legal-intern-dublin_dublin_223e99",
-      "first_seen": "2026-12-17",
       "suspicious": false
     }
   ]
