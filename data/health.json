@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-19T21:27:40+00:00",
+  "generated": "2026-12-20T05:15:35+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 726,
+      "found": 727,
       "kept": 0,
       "error": ""
     },
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 561,
+      "found": 560,
       "kept": 3,
       "error": ""
     },

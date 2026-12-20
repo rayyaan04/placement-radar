@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T21:27:40+00:00",
+  "generated": "2026-12-20T05:15:35+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -11,17 +11,6 @@
       "posted": "Posted Yesterday",
       "key": "salesforce_summer-2027-intern-product-program-management_2-locations_955661",
       "first_seen": "2026-12-19",
-      "suspicious": false
-    },
-    {
-      "company": "DoorDash",
-      "title": "Product Design, Intern (Summer 2027)",
-      "location": "New York City, NY; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
-      "source": "greenhouse",
-      "posted": "2026-12-18",
-      "key": "doordash_product-design-intern-summer-2027_new-york-city_983c74",
-      "first_seen": "2026-12-18",
       "suspicious": false
     }
   ]
