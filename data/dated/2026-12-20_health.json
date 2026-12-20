@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-20T05:15:35+00:00",
+  "generated": "2026-12-20T12:33:57+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 727,
+      "found": 725,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 189,
+      "found": 190,
       "kept": 9,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 906,
+      "found": 904,
       "kept": 0,
       "error": ""
     },
@@ -144,9 +144,9 @@
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 0,
+      "found": 2,
       "kept": 0,
-      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
+      "error": ""
     },
     {
       "company": "eBay",
