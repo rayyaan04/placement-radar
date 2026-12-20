@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T12:33:57+00:00",
+  "generated": "2026-12-20T19:23:31+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 174,
+      "found": 173,
       "kept": 0,
       "error": ""
     },
@@ -144,9 +144,9 @@
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",
@@ -158,14 +158,14 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 741,
+      "found": 740,
       "kept": 19,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 745,
+      "found": 744,
       "kept": 13,
       "error": ""
     },
