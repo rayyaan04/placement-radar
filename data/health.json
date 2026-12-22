@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-21T21:09:04+00:00",
+  "generated": "2026-12-22T02:43:24+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 724,
+      "found": 730,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 193,
-      "kept": 10,
+      "found": 196,
+      "kept": 11,
       "error": ""
     },
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 557,
+      "found": 558,
       "kept": 3,
       "error": ""
     },
@@ -74,30 +74,30 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 896,
+      "found": 892,
       "kept": 0,
       "error": ""
     },
     {
       "company": "NVIDIA",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "found": 80,
+      "kept": 42,
+      "error": ""
     },
     {
       "company": "Salesforce",
       "platform": "workday",
-      "found": 46,
+      "found": 45,
       "kept": 2,
       "error": ""
     },
     {
       "company": "CrowdStrike",
       "platform": "workday",
-      "found": 57,
-      "kept": 2,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
     },
     {
       "company": "Visa",
@@ -123,16 +123,16 @@
     {
       "company": "PayPal",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+      "found": 44,
+      "kept": 8,
+      "error": ""
     },
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 44,
-      "kept": 3,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "company": "HPE",
@@ -158,21 +158,21 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 732,
+      "found": 733,
       "kept": 15,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 730,
+      "found": 729,
       "kept": 12,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 391,
+      "found": 395,
       "kept": 4,
       "error": ""
     },
@@ -186,7 +186,7 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 453,
+      "found": 448,
       "kept": 5,
       "error": ""
     },
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 399,
+      "found": 398,
       "kept": 8,
       "error": ""
     }
