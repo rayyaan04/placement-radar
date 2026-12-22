@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:26:52+00:00",
+  "generated": "2026-12-22T19:25:51+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -36,25 +36,146 @@
       "suspicious": false
     },
     {
-      "company": "CrowdStrike",
-      "title": "Technical Account Management Intern (Barcelona, ESP)",
-      "location": "Spain - Barcelona",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/Spain---Barcelona/Technical-Account-Management-Intern--Barcelona--ESP-_R31286",
+      "company": "NVIDIA",
+      "title": "Software Engineering Intern",
+      "location": "2 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226",
       "source": "workday",
-      "posted": "Posted Today",
-      "key": "crowdstrike_technical-account-management-intern-barcelona-esp_spain-barcelona_4518f2",
+      "posted": "Posted 29 Days Ago",
+      "key": "nvidia_software-engineering-intern_2-locations_e715e9",
       "first_seen": "2026-12-22",
       "suspicious": false
     },
     {
-      "company": "CrowdStrike",
-      "title": "Privacy Launch Intern (Summer 2027)",
-      "location": "3 Locations",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580",
+      "company": "NVIDIA",
+      "title": "GPU Firmware Intern - 2027",
+      "location": "Taiwan, Taipei",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/GPU-Firmware-Intern---2027_JR2029959",
       "source": "workday",
-      "posted": "Posted 4 Days Ago",
-      "key": "crowdstrike_privacy-launch-intern-summer-2027_3-locations_12db04",
-      "first_seen": "2026-12-21",
+      "posted": "Posted 30+ Days Ago",
+      "key": "nvidia_gpu-firmware-intern-2027_taiwan_f833d1",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Applied Research Intern - 2027",
+      "location": "Armenia, Yerevan",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233",
+      "source": "workday",
+      "posted": "Posted 28 Days Ago",
+      "key": "nvidia_applied-research-intern-2027_armenia_6a07ef",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Developer Technology Intern - Video",
+      "location": "Germany, Wuerselen",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Developer-Technology-Intern---Video_JR2029859",
+      "source": "workday",
+      "posted": "Posted 27 Days Ago",
+      "key": "nvidia_developer-technology-intern-video_germany_05f6ef",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Sales Operations Intern - 2027",
+      "location": "2 Locations",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Poland-Warsaw/Sales-Operations-Intern---2027_JR2030813",
+      "source": "workday",
+      "posted": "Posted 19 Days Ago",
+      "key": "nvidia_sales-operations-intern-2027_2-locations_daad3a",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Research Scientist Intern - 2027",
+      "location": "Switzerland, Zurich",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742",
+      "source": "workday",
+      "posted": "Posted 20 Days Ago",
+      "key": "nvidia_research-scientist-intern-2027_switzerland_d8e920",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "DLA Arch Intern - 2027",
+      "location": "China, Shanghai",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/DLA-Arch-Intern---2027_JR2031037",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago",
+      "key": "nvidia_dla-arch-intern-2027_china_4a628d",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Arch Intern, CPU - 2027",
+      "location": "China, Shanghai",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Arch-Intern--CPU---2027_JR2031028",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago",
+      "key": "nvidia_arch-intern-cpu-2027_china_9f0322",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "PVA Arch Intern - 2027",
+      "location": "China, Shanghai",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/PVA-Arch-Intern---2027_JR2031080",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago",
+      "key": "nvidia_pva-arch-intern-2027_china_7626d2",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Display Arch Intern - 2027",
+      "location": "China, Shanghai",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Display-Arch-Intern---2027_JR2031046",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago",
+      "key": "nvidia_display-arch-intern-2027_china_78e858",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Design Verification Intern - 2027",
+      "location": "China, Shanghai",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/Design-Verification-Intern---2027_JR2031097",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago",
+      "key": "nvidia_design-verification-intern-2027_china_75eb03",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Slack Research, Undergrad",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-slack-research-undergrad_california-san-francisco_25af65",
+      "first_seen": "2026-12-22",
+      "suspicious": false
+    },
+    {
+      "company": "eBay",
+      "title": "Intern SWE, Hadoop Platform",
+      "location": "Dublin",
+      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "ebay_intern-swe-hadoop-platform_dublin_08cb93",
+      "first_seen": "2026-12-22",
       "suspicious": false
     },
     {
