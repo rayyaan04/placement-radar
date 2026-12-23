@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:22:11+00:00",
+  "generated": "2026-12-23T19:06:21+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -37,23 +37,23 @@
     },
     {
       "company": "MongoDB",
-      "title": "2027 - Sales Intern, US",
-      "location": "Austin; New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+      "title": "2027 - Sales Intern, Toronto",
+      "location": "Toronto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
       "source": "greenhouse",
-      "posted": "2026-12-22",
-      "key": "mongodb_2027-sales-intern-us_austin_3e5666",
+      "posted": "2026-12-23",
+      "key": "mongodb_2027-sales-intern-toronto_toronto_913449",
       "first_seen": "2026-12-23",
       "suspicious": false
     },
     {
       "company": "MongoDB",
-      "title": "Sales Intern",
-      "location": "Toronto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+      "title": "2027 - Sales Intern, US",
+      "location": "Austin; New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
       "source": "greenhouse",
-      "posted": "2026-12-22",
-      "key": "mongodb_sales-intern_toronto_032aef",
+      "posted": "2026-12-23",
+      "key": "mongodb_2027-sales-intern-us_austin_3e5666",
       "first_seen": "2026-12-23",
       "suspicious": false
     }
