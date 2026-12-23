@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:27:48+00:00",
+  "generated": "2026-12-23T10:22:11+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -15,11 +15,22 @@
     },
     {
       "company": "Salesforce",
+      "title": "Summer 2027 Intern- Technical Support",
+      "location": "India - Bangalore",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-technical-support_india-bangalore_1deea4",
+      "first_seen": "2026-12-23",
+      "suspicious": false
+    },
+    {
+      "company": "Salesforce",
       "title": "Summer 2027 Intern - Slack Research, Undergrad",
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
       "source": "workday",
-      "posted": "Posted Today",
+      "posted": "Posted Yesterday",
       "key": "salesforce_summer-2027-intern-slack-research-undergrad_california-san-francisco_25af65",
       "first_seen": "2026-12-22",
       "suspicious": false
