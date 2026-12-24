@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T01:32:48+00:00",
+  "generated": "2026-12-24T10:37:10+00:00",
   "window_days": 2,
   "postings": [
     {
@@ -8,7 +8,7 @@
       "location": "India - Bangalore",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
       "source": "workday",
-      "posted": "Posted Today",
+      "posted": "Posted Yesterday",
       "key": "salesforce_summer-2027-intern-technical-support_india-bangalore_1deea4",
       "first_seen": "2026-12-23",
       "suspicious": false
@@ -33,6 +33,17 @@
       "posted": "2026-12-23",
       "key": "mongodb_2027-sales-intern-us_austin_3e5666",
       "first_seen": "2026-12-23",
+      "suspicious": false
+    },
+    {
+      "company": "Snowflake",
+      "title": "Software Engineer Intern - Warsaw Security",
+      "location": "PL-Warsaw-Lixa C",
+      "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+      "source": "ashby",
+      "posted": "2026-12-24",
+      "key": "snowflake_software-engineer-intern-warsaw-security_pl-warsaw-lixa-c_a38919",
+      "first_seen": "2026-12-24",
       "suspicious": false
     }
   ]
