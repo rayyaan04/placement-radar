@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T10:37:10+00:00",
+  "generated": "2026-12-24T18:54:17+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 544,
+      "found": 543,
       "kept": 3,
       "error": ""
     },
@@ -32,7 +32,7 @@
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 140,
+      "found": 141,
       "kept": 9,
       "error": ""
     },
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 169,
+      "found": 170,
       "kept": 0,
       "error": ""
     },
@@ -74,16 +74,16 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 885,
+      "found": 877,
       "kept": 0,
       "error": ""
     },
     {
       "company": "NVIDIA",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "found": 80,
+      "kept": 42,
+      "error": ""
     },
     {
       "company": "Salesforce",
@@ -158,35 +158,35 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 725,
+      "found": 724,
       "kept": 15,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 725,
+      "found": 720,
       "kept": 12,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 379,
+      "found": 378,
       "kept": 4,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 393,
+      "found": 394,
       "kept": 10,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 444,
+      "found": 441,
       "kept": 7,
       "error": ""
     },
@@ -214,7 +214,7 @@
     {
       "company": "Wise",
       "platform": "greenhouse",
-      "found": 17,
+      "found": 18,
       "kept": 0,
       "error": ""
     },
