@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T19:06:21+00:00",
+  "generated": "2026-12-24T01:32:48+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 735,
+      "found": 736,
       "kept": 0,
       "error": ""
     },
@@ -18,14 +18,14 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 544,
+      "found": 543,
       "kept": 3,
       "error": ""
     },
     {
       "company": "Jane Street",
       "platform": "greenhouse",
-      "found": 213,
+      "found": 212,
       "kept": 0,
       "error": ""
     },
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 168,
+      "found": 169,
       "kept": 0,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 887,
+      "found": 885,
       "kept": 0,
       "error": ""
     },
@@ -165,21 +165,21 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 726,
+      "found": 721,
       "kept": 12,
       "error": ""
     },
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 380,
+      "found": 379,
       "kept": 4,
       "error": ""
     },
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 392,
+      "found": 393,
       "kept": 10,
       "error": ""
     },
@@ -193,7 +193,7 @@
     {
       "company": "Monzo",
       "platform": "greenhouse",
-      "found": 63,
+      "found": 62,
       "kept": 0,
       "error": ""
     },
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 401,
+      "found": 399,
       "kept": 8,
       "error": ""
     }
