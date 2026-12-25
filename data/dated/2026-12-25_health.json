@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:45:18+00:00",
+  "generated": "2026-12-25T18:48:37+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -123,9 +123,9 @@
     {
       "company": "PayPal",
       "platform": "workday",
-      "found": 44,
-      "kept": 10,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "company": "Mastercard",
@@ -144,9 +144,9 @@
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",

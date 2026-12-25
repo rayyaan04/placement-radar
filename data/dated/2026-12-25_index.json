@@ -1,29 +1,7 @@
 {
-  "generated": "2026-12-25T10:45:18+00:00",
+  "generated": "2026-12-25T18:48:37+00:00",
   "window_days": 2,
   "postings": [
-    {
-      "company": "PayPal",
-      "title": "Cyber Security Engineer – Intern",
-      "location": "Bangalore, Karnataka, India",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Cybersecurity-Intern---Product---AI-Security_R0139912",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago",
-      "key": "paypal_cyber-security-engineer-intern_bangalore_64eaa8",
-      "first_seen": "2026-12-25",
-      "suspicious": false
-    },
-    {
-      "company": "PayPal",
-      "title": "Machine Learning, AI Intern",
-      "location": "2 Locations",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning--AI-Intern_R0139940",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago",
-      "key": "paypal_machine-learning-ai-intern_2-locations_d9dbac",
-      "first_seen": "2026-12-25",
-      "suspicious": false
-    },
     {
       "company": "Snowflake",
       "title": "Software Engineer Intern - Warsaw Security",
