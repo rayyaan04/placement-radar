@@ -1,0 +1,83 @@
+{
+  "generated": "2026-12-25T01:25:45+00:00",
+  "window_days": 2,
+  "postings": [
+    {
+      "company": "Visa",
+      "title": "Consulting & Analytics Summer Intern",
+      "location": "PT - Lisbon, Portugal",
+      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/PT---Lisbon-Portugal/Consulting---Analytics-Summer-Intern_REF090118W-1",
+      "source": "workday",
+      "posted": "Posted 2 Days Ago",
+      "key": "visa_consulting-analytics-summer-intern_pt-lisbon_489336",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Visa",
+      "title": "Consulting & Analytics Intern",
+      "location": "LV - Riga, Latvia",
+      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/LV---Riga-Latvia/Consulting---Analytics-Intern_REF091966W",
+      "source": "workday",
+      "posted": "Posted 6 Days Ago",
+      "key": "visa_consulting-analytics-intern_lv-riga_71e9f7",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Visa",
+      "title": "Visa Consulting & Analytics (VCA) Intern",
+      "location": "MX - Mexico City, Mexico",
+      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Intern_REF086154W",
+      "source": "workday",
+      "posted": "Posted 6 Days Ago",
+      "key": "visa_visa-consulting-analytics-vca-intern_mx-mexico-city_be042c",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Engineer Intern",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "adobe_2027-intern-gtm-ai-engineer-intern_san-jose_be4299",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Product Management Intern",
+      "location": "San Jose",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "adobe_2027-intern-gtm-ai-product-management-intern_san-jose_dd0643",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Adobe",
+      "title": "2027 MBA Intern - Customer Strategy Associate",
+      "location": "New York",
+      "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/XMLNAME-2027-MBA-Intern---Digital-Strategy-Associate--Strategic-Advisory_R172922",
+      "source": "workday",
+      "posted": "Posted 2 Days Ago",
+      "key": "adobe_2027-mba-intern-customer-strategy-associate_new-york_cf819b",
+      "first_seen": "2026-12-25",
+      "suspicious": false
+    },
+    {
+      "company": "Snowflake",
+      "title": "Software Engineer Intern - Warsaw Security",
+      "location": "PL-Warsaw-Lixa C",
+      "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+      "source": "ashby",
+      "posted": "2026-12-24",
+      "key": "snowflake_software-engineer-intern-warsaw-security_pl-warsaw-lixa-c_a38919",
+      "first_seen": "2026-12-24",
+      "suspicious": false
+    }
+  ]
+}
