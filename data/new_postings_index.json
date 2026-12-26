@@ -1,17 +1,5 @@
 {
-  "generated": "2026-12-25T18:48:37+00:00",
+  "generated": "2026-12-26T01:17:34+00:00",
   "window_days": 2,
-  "postings": [
-    {
-      "company": "Snowflake",
-      "title": "Software Engineer Intern - Warsaw Security",
-      "location": "PL-Warsaw-Lixa C",
-      "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
-      "source": "ashby",
-      "posted": "2026-12-24",
-      "key": "snowflake_software-engineer-intern-warsaw-security_pl-warsaw-lixa-c_a38919",
-      "first_seen": "2026-12-24",
-      "suspicious": false
-    }
-  ]
+  "postings": []
 }
