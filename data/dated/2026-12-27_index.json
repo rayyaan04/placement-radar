@@ -1,39 +1,5 @@
 {
-  "generated": "2026-12-27T13:34:11+00:00",
+  "generated": "2026-12-27T19:51:43+00:00",
   "window_days": 2,
-  "postings": [
-    {
-      "company": "HPE",
-      "title": "Hardware Engineering Intern",
-      "location": "Westford, Massachusetts, United States of America",
-      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago",
-      "key": "hpe_hardware-engineering-intern_westford_5ff6a1",
-      "first_seen": "2026-12-27",
-      "suspicious": false
-    },
-    {
-      "company": "HPE",
-      "title": "Electrical Engineer Intern",
-      "location": "Chippewa Falls, Wisconsin, United States of America",
-      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electrical-Engineer-Intern_1213420",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago",
-      "key": "hpe_electrical-engineer-intern_chippewa-falls_322108",
-      "first_seen": "2026-12-27",
-      "suspicious": false
-    },
-    {
-      "company": "HPE",
-      "title": "Hybrid Cloud Intern (Placement Year)",
-      "location": "Winnersh, Berkshire, United Kingdom",
-      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Solutions-Intern---Advisory---Professional-Services_1216768",
-      "source": "workday",
-      "posted": "Posted 10 Days Ago",
-      "key": "hpe_hybrid-cloud-intern-placement-year_winnersh_06d032",
-      "first_seen": "2026-12-27",
-      "suspicious": false
-    }
-  ]
+  "postings": []
 }
