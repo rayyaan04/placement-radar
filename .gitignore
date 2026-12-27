@@ -227,3 +227,4 @@ __marimo__/
 # dont add personal files
 evaluation/roles.csv
 evaluation/filtered.csv
+data/private.db*
