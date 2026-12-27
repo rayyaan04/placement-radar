@@ -8,6 +8,7 @@ from pathlib import Path
 import yaml
 import shutil
 
+from placement_radar import db
 from placement_radar.clean import clean_text
 from placement_radar.filter import is_early_careers
 from placement_radar.http import FetchError
@@ -115,6 +116,14 @@ def main(argv=None):
     # seen.json is memory fo next time
     write_json(root/"data"/"seen.json", seen)
     # one summary line for the terminal and github actions log
+    
+    # save this run to the database: every posting seen, plus any source errors
+    errorText = "; ".join(f"{healthRow['company']}: {healthRow['error']}" for healthRow in health if healthRow["error"])
+    conn = db.connect(root / "data" / "radar.db")
+    db.create_tables(conn, db.SCHEMA_PATH)
+    db.record_run(conn, postings, now.isoformat(timespec="seconds"), errorText)
+    conn.close()
+    
     errors = sum(1 for healthRow in health if healthRow["error"])
     print(f"{len(sources)} sources, {len(postings)} early careers postings, {len(recent)} new, {errors} errors")
 
