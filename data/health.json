@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T05:57:19+00:00",
+  "generated": "2026-12-27T13:34:11+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -109,23 +109,23 @@
     {
       "company": "Intel",
       "platform": "workday",
-      "found": 78,
-      "kept": 40,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
     },
     {
       "company": "Adobe",
       "platform": "workday",
-      "found": 41,
-      "kept": 35,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "company": "PayPal",
       "platform": "workday",
-      "found": 44,
-      "kept": 10,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "company": "Mastercard",
@@ -137,16 +137,16 @@
     {
       "company": "HPE",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
+      "found": 76,
+      "kept": 53,
+      "error": ""
     },
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",
