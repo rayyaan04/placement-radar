@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T11:48:25+00:00",
+  "generated": "2026-12-28T22:38:38+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 737,
+      "found": 738,
       "kept": 0,
       "error": ""
     },
@@ -18,7 +18,7 @@
     {
       "company": "Cloudflare",
       "platform": "greenhouse",
-      "found": 540,
+      "found": 536,
       "kept": 3,
       "error": ""
     },
@@ -39,14 +39,14 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 131,
+      "found": 130,
       "kept": 10,
       "error": ""
     },
     {
       "company": "Hudson River Trading",
       "platform": "greenhouse",
-      "found": 80,
+      "found": 76,
       "kept": 5,
       "error": ""
     },
@@ -60,7 +60,7 @@
     {
       "company": "Sony",
       "platform": "greenhouse",
-      "found": 170,
+      "found": 169,
       "kept": 0,
       "error": ""
     },
@@ -74,7 +74,7 @@
     {
       "company": "OpenAI",
       "platform": "ashby",
-      "found": 877,
+      "found": 874,
       "kept": 0,
       "error": ""
     },
@@ -116,9 +116,9 @@
     {
       "company": "Adobe",
       "platform": "workday",
-      "found": 41,
-      "kept": 35,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "company": "PayPal",
@@ -130,9 +130,9 @@
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 43,
-      "kept": 3,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "company": "HPE",
@@ -144,9 +144,9 @@
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",
@@ -165,7 +165,7 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 716,
+      "found": 701,
       "kept": 12,
       "error": ""
     },
@@ -186,8 +186,8 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 441,
-      "kept": 7,
+      "found": 436,
+      "kept": 6,
       "error": ""
     },
     {
@@ -221,7 +221,7 @@
     {
       "company": "Snowflake",
       "platform": "ashby",
-      "found": 396,
+      "found": 391,
       "kept": 9,
       "error": ""
     }
