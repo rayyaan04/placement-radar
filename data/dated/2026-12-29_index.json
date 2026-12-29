@@ -1,18 +1,7 @@
 {
-  "generated": "2026-12-29T03:10:55+00:00",
+  "generated": "2026-12-29T07:21:07+00:00",
   "window_days": 2,
   "postings": [
-    {
-      "company": "CrowdStrike",
-      "title": "Sales Tech Internship- Summer 2027",
-      "location": "3 Locations",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806",
-      "source": "workday",
-      "posted": "Posted Today",
-      "key": "crowdstrike_sales-tech-internship-summer-2027_3-locations_bf4578",
-      "first_seen": "2026-12-29",
-      "suspicious": false
-    },
     {
       "company": "Visa",
       "title": "VCA Intern - Graduates Summer 2028/December 2027",
@@ -44,17 +33,6 @@
       "posted": "Posted Today",
       "key": "paypal_software-engineer-intern_shanghai_521ad3",
       "first_seen": "2026-12-29",
-      "suspicious": false
-    },
-    {
-      "company": "Mastercard",
-      "title": "Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece",
-      "location": "Athens, Greece",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694-1",
-      "source": "workday",
-      "posted": "Posted 4 Days Ago",
-      "key": "mastercard_associate-consultant-intern-strategy-marketing-summer-2027-a_athens_7d5ad2",
-      "first_seen": "2026-12-28",
       "suspicious": false
     },
     {

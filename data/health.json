@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:10:55+00:00",
+  "generated": "2026-12-29T07:21:07+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -32,7 +32,7 @@
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 140,
+      "found": 141,
       "kept": 9,
       "error": ""
     },
@@ -81,23 +81,23 @@
     {
       "company": "NVIDIA",
       "platform": "workday",
-      "found": 80,
-      "kept": 42,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
     },
     {
       "company": "Salesforce",
       "platform": "workday",
       "found": 44,
-      "kept": 2,
+      "kept": 1,
       "error": ""
     },
     {
       "company": "CrowdStrike",
       "platform": "workday",
-      "found": 55,
-      "kept": 1,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
     },
     {
       "company": "Visa",
@@ -130,23 +130,23 @@
     {
       "company": "Mastercard",
       "platform": "workday",
-      "found": 43,
-      "kept": 3,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
     },
     {
       "company": "HPE",
       "platform": "workday",
-      "found": 76,
-      "kept": 53,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
     },
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",
@@ -172,7 +172,7 @@
     {
       "company": "Datadog",
       "platform": "greenhouse",
-      "found": 374,
+      "found": 375,
       "kept": 4,
       "error": ""
     },
