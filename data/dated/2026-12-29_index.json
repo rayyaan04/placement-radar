@@ -1,50 +1,5 @@
 {
-  "generated": "2026-12-29T07:21:07+00:00",
+  "generated": "2026-12-29T17:23:09+00:00",
   "window_days": 2,
-  "postings": [
-    {
-      "company": "Visa",
-      "title": "VCA Intern - Graduates Summer 2028/December 2027",
-      "location": "AZ - Baku, Azerbaijan",
-      "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/AZ---Baku-Azerbaijan/VCA-Intern---Graduates-Summer-2028-December-2027_REF086781W",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago",
-      "key": "visa_vca-intern-graduates-summer-2028-december-2027_az-baku_a2f044",
-      "first_seen": "2026-12-29",
-      "suspicious": false
-    },
-    {
-      "company": "Intel",
-      "title": "AI Software Engineering Summer Intern",
-      "location": "US, Arizona, Phoenix",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
-      "source": "workday",
-      "posted": "Posted Today",
-      "key": "intel_ai-software-engineering-summer-intern_us_a84b1b",
-      "first_seen": "2026-12-29",
-      "suspicious": false
-    },
-    {
-      "company": "PayPal",
-      "title": "Software Engineer Intern",
-      "location": "Shanghai, China",
-      "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Shanghai-China/Software-Engineer-Intern_R0138873",
-      "source": "workday",
-      "posted": "Posted Today",
-      "key": "paypal_software-engineer-intern_shanghai_521ad3",
-      "first_seen": "2026-12-29",
-      "suspicious": false
-    },
-    {
-      "company": "eBay",
-      "title": "Intern SWE, Cloud Platform",
-      "location": "Dublin",
-      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Cloud-Platform_R0078074",
-      "source": "workday",
-      "posted": "Posted 5 Days Ago",
-      "key": "ebay_intern-swe-cloud-platform_dublin_7a02e6",
-      "first_seen": "2026-12-28",
-      "suspicious": false
-    }
-  ]
+  "postings": []
 }
