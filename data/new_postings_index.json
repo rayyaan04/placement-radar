@@ -1,5 +1,61 @@
 {
-  "generated": "2026-12-29T17:23:09+00:00",
+  "generated": "2026-12-29T23:45:21+00:00",
   "window_days": 2,
-  "postings": []
+  "postings": [
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+      "location": "3 Locations",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "salesforce_summer-2027-intern-product-management-enterprise-security_3-locations_b57a03",
+      "first_seen": "2026-12-29",
+      "suspicious": false
+    },
+    {
+      "company": "CrowdStrike",
+      "title": "Information Security Launch Intern (Summer 2027)",
+      "location": "USA - Sunnyvale, CA",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Information-Security-Launch-Intern--Summer-2027-_R30617",
+      "source": "workday",
+      "posted": "Posted Today",
+      "key": "crowdstrike_information-security-launch-intern-summer-2027_usa-sunnyvale_23b873",
+      "first_seen": "2026-12-29",
+      "suspicious": false
+    },
+    {
+      "company": "CrowdStrike",
+      "title": "Sales Tech Internship- Summer 2027",
+      "location": "3 Locations",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806",
+      "source": "workday",
+      "posted": "Posted Yesterday",
+      "key": "crowdstrike_sales-tech-internship-summer-2027_3-locations_bf4578",
+      "first_seen": "2026-12-29",
+      "suspicious": false
+    },
+    {
+      "company": "HPE",
+      "title": "Program Management Intern",
+      "location": "2 Locations",
+      "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Roseville-California-United-States-of-America/Program-Management-Intern_1213503",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago",
+      "key": "hpe_program-management-intern_2-locations_7b5ae7",
+      "first_seen": "2026-12-29",
+      "suspicious": false
+    },
+    {
+      "company": "eBay",
+      "title": "Intern SWE, Cloud Platform",
+      "location": "Dublin",
+      "url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply/job/Dublin/Intern-SWE--Cloud-Platform_R0078074",
+      "source": "workday",
+      "posted": "Posted 6 Days Ago",
+      "key": "ebay_intern-swe-cloud-platform_dublin_7a02e6",
+      "first_seen": "2026-12-28",
+      "suspicious": false
+    }
+  ]
 }
