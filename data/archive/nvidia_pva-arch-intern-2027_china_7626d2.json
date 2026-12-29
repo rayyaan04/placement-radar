@@ -4,8 +4,8 @@
   "location": "China, Shanghai",
   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/China-Shanghai/PVA-Arch-Intern---2027_JR2031080",
   "source": "workday",
-  "posted": "Posted 18 Days Ago",
-  "description": "",
+  "posted": "Posted 19 Days Ago",
+  "description": "NVIDIA MMPLEX PVA team is looking for highly talented students to drive our PVA architecture efforts. PVA is NVIDIA’s programmable vision accelerator for computer vision, autonomous driving, and robotics. In this role, you will develop various software on PVA, evaluate new architectural features and guide future PVA design.\nWhat you'll be doing:\nWork on delivering most efficient software on PVA for computer vision algorithm, autonomous driving, and robotics solutions.\nAnalyze, prototype and optimize key applications for both existing and new architectures for PVA.\nBuild model to predict performance, power and reliability on future architectures and propose and evaluate new architecture features.\nBe involved in crafting tools to analyze, simulate, validate, and verify application performance and energy consumption.\nCollaborate with different teams to improve the PVA architecture to extend the state of the art in performance, efficiency, reliability, and programmability.\nWhat we need to see:\nPursuing Master’s or PhD candidate in relevant discipline (CE, CS&E, CS, AI).\nStrong C/C++ programming and software design skills.\nBackground in computer architecture, high-performance computing.\nWays to stand out from the crowd:\nDSP programming, performance analysis, modelling, and optimization experience (GPU programming experience is a plus).\nBackground in computer vision algorithm, autonomous driving and robotics will be a plus.",
   "key": "nvidia_pva-arch-intern-2027_china_7626d2",
   "first_seen": "2026-12-22",
   "suspicious": false
