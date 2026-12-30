@@ -34,82 +34,6 @@ The main program; it reads every source in `sources.yaml`, collects every postin
 ### state.py 
 Remembers which postings have been seen before and picks out the ones first seen in the last 2 days
 
-## Postings Database
-Every fetcher run also saves into a SQLite database, `data/radar.db`, so nothing is lost when `new_postings.json` moves on to newer roles. As of 29 Dec 2026 it holds 500 postings from 25 employers going back to 8 Nov, across 34 runs and 1,289 sightings.
-
-### How it works
-`record_run()` in `placement_radar/db.py` writes each run in one transaction. It adds a row to the `runs` table, upserts each posting's employer and the posting itself on their unique keys (`name` and `posting_key`), then adds one row to `sightings` for every posting the run saw. If anything fails partway through, the whole run is rolled back.
-
-`sightings` turns it into a history of postings. A posting seen in 20 runs has one row in `postings` and 20 in `sightings`, so first seen, last seen and how long a role stayed open are all worked out from it instead of being stored.
-
-The schema is in 3NF. Tier is stored once on `employers`, and a posting that lists several cities gets one `posting_locations` row per city instead of a comma separated list. Foreign keys are switched on for every connection.
-
-Postings found before the database existed were loaded from `data/archive/` by `placement_radar/backfill.py`, as one past run per first seen date. GitHub Actions commits the updated database after every run.
-```mermaid
-erDiagram
-	postings }o--|| employers : references
-	posting_locations }o--|| postings : references
-	sightings }o--|| postings : references
-	runs ||--o{ sightings : references
-
-	employers {
-		INTEGER employer_id PK
-		TEXT name UK
-		TEXT tier
-		INTEGER tier_provisional
-		TEXT platform
-	}
-
-	postings {
-		INTEGER posting_id PK
-		TEXT posting_key UK
-		INTEGER employer_id FK
-		TEXT title
-		INTEGER length_months
-		TEXT band
-		TEXT deadline
-		TEXT posting_url
-	}
-
-	posting_locations {
-		INTEGER posting_id PK, FK
-		TEXT city PK
-	}
-
-	runs {
-		INTEGER run_id PK, FK
-		TEXT started_at
-		TEXT source
-		TEXT errors
-	}
-
-	sightings {
-		INTEGER posting_id PK, FK
-		INTEGER run_id PK, FK
-	}
-```
-### Queries
-These are all in `queries/`, run with `python run_query.py queries/<file>.sql`.
-
-| File | What it answers |
-| --- | --- |
-| `postings_per_employer_per_week.sql` | How many new postings were found each week per employer |
-| `days_open.sql` | Days between each posting's first and last sighting, and whether it's still listed |
-| `new_roles_per_run.sql` | How many postings each run saw for the first time |
-| `employer_rank.sql` | Employers ranked by number of postings, using the `RANK()` window function |
-
-### Example Output from `employer_rank.sql` 
-| employer_rank | name | postings |
-| --- | --- | --- |
-| 1 | Intel | 75 |
-| 2 | HPE | 67 |
-| 3 | NVIDIA | 53 |
-| 4 | Adobe | 50 |
-| 5 | Visa | 40 |
-
-### Tests
-`tests/test_db.py` runs against an in-memory database, so it never touches `radar.db`. It checks that the tables are created, that saving the same run twice adds no duplicate postings, that a posting seen in two runs gets two sightings, that a run which fails halfway saves nothing, and that a sighting for a posting that doesn't exist is refused.
-
 ## Platforms & adding a company
 Most big employers' careers sites are a front end for one of a few hiring platforms. Each platform publishes its jobs as JSON, and the fetcher has one adapter per platform that turns that JSON into postings.
 
@@ -193,6 +117,82 @@ In powershell:
 > 
 ## Github Actions
 `tests.yml` runs on every push, `fetch.yml` runs on every 3 hours on the 17th minute (to avoid thelarge amount of traffic at 0th minute), and then commits data/ back to the repo
+
+## Postings Database
+Every fetcher run also saves into a SQLite database, `data/radar.db`, so nothing is lost when `new_postings.json` moves on to newer roles. As of 29 Dec 2026 it holds 500 postings from 25 employers going back to 8 Nov, across 34 runs and 1,289 sightings.
+
+### How it works
+`record_run()` in `placement_radar/db.py` writes each run in one transaction. It adds a row to the `runs` table, upserts each posting's employer and the posting itself on their unique keys (`name` and `posting_key`), then adds one row to `sightings` for every posting the run saw. If anything fails partway through, the whole run is rolled back.
+
+`sightings` turns it into a history of postings. A posting seen in 20 runs has one row in `postings` and 20 in `sightings`, so first seen, last seen and how long a role stayed open are all worked out from it instead of being stored.
+
+The schema is in 3NF. Tier is stored once on `employers`, and a posting that lists several cities gets one `posting_locations` row per city instead of a comma separated list. Foreign keys are switched on for every connection.
+
+Postings found before the database existed were loaded from `data/archive/` by `placement_radar/backfill.py`, as one past run per first seen date. GitHub Actions commits the updated database after every run.
+```mermaid
+erDiagram
+	postings }o--|| employers : references
+	posting_locations }o--|| postings : references
+	sightings }o--|| postings : references
+	runs ||--o{ sightings : references
+
+	employers {
+		INTEGER employer_id PK
+		TEXT name UK
+		TEXT tier
+		INTEGER tier_provisional
+		TEXT platform
+	}
+
+	postings {
+		INTEGER posting_id PK
+		TEXT posting_key UK
+		INTEGER employer_id FK
+		TEXT title
+		INTEGER length_months
+		TEXT band
+		TEXT deadline
+		TEXT posting_url
+	}
+
+	posting_locations {
+		INTEGER posting_id PK, FK
+		TEXT city PK
+	}
+
+	runs {
+		INTEGER run_id PK, FK
+		TEXT started_at
+		TEXT source
+		TEXT errors
+	}
+
+	sightings {
+		INTEGER posting_id PK, FK
+		INTEGER run_id PK, FK
+	}
+```
+### Queries
+These are all in `queries/`, run with `python run_query.py queries/<file>.sql`.
+
+| File | What it answers |
+| --- | --- |
+| `postings_per_employer_per_week.sql` | How many new postings were found each week per employer |
+| `days_open.sql` | Days between each posting's first and last sighting, and whether it's still listed |
+| `new_roles_per_run.sql` | How many postings each run saw for the first time |
+| `employer_rank.sql` | Employers ranked by number of postings, using the `RANK()` window function |
+
+### Example Output from `employer_rank.sql` 
+| employer_rank | name | postings |
+| --- | --- | --- |
+| 1 | Intel | 75 |
+| 2 | HPE | 67 |
+| 3 | NVIDIA | 53 |
+| 4 | Adobe | 50 |
+| 5 | Visa | 40 |
+
+### Tests
+`tests/test_db.py` runs against an in-memory database, so it never touches `radar.db`. It checks that the tables are created, that saving the same run twice adds no duplicate postings, that a posting seen in two runs gets two sightings, that a run which fails halfway saves nothing, and that a sighting for a posting that doesn't exist is refused.
 
 ## Limitations
 - **Companies who are on their own system** - Google, Apple, Microsoft, Meta are not covered by this, and will instead be left to the Cowork daily run.
