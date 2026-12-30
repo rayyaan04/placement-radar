@@ -4,3 +4,5 @@ FROM employers
 INNER JOIN postings ON postings.employer_id=employers.employer_id
 GROUP BY employers.name
 ORDER BY employer_rank 
+
+-- 
