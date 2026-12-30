@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-29T23:45:21+00:00",
+  "generated": "2026-12-30T06:45:31+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 737,
+      "found": 735,
       "kept": 0,
       "error": ""
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
-      "found": 196,
+      "found": 197,
       "kept": 11,
       "error": ""
     },
@@ -32,7 +32,7 @@
     {
       "company": "IMC",
       "platform": "greenhouse",
-      "found": 141,
+      "found": 142,
       "kept": 9,
       "error": ""
     },
@@ -81,9 +81,9 @@
     {
       "company": "NVIDIA",
       "platform": "workday",
-      "found": 0,
-      "kept": 0,
-      "error": "FetchError: http 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs"
+      "found": 80,
+      "kept": 40,
+      "error": ""
     },
     {
       "company": "Salesforce",
@@ -95,9 +95,9 @@
     {
       "company": "CrowdStrike",
       "platform": "workday",
-      "found": 57,
-      "kept": 4,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs"
     },
     {
       "company": "Visa",
@@ -116,9 +116,9 @@
     {
       "company": "Adobe",
       "platform": "workday",
-      "found": 41,
-      "kept": 35,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
     },
     {
       "company": "PayPal",
@@ -137,9 +137,9 @@
     {
       "company": "HPE",
       "platform": "workday",
-      "found": 76,
-      "kept": 53,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
     },
     {
       "company": "Autodesk",
@@ -151,9 +151,9 @@
     {
       "company": "eBay",
       "platform": "workday",
-      "found": 44,
-      "kept": 3,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs"
     },
     {
       "company": "Stripe",
@@ -165,7 +165,7 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 685,
+      "found": 686,
       "kept": 12,
       "error": ""
     },
