@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-31T17:18:47+00:00",
+  "generated": "2026-12-31T23:42:19+00:00",
   "sources": [
     {
       "company": "Anthropic",
       "platform": "greenhouse",
-      "found": 735,
+      "found": 736,
       "kept": 0,
       "error": ""
     },
@@ -39,7 +39,7 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 127,
+      "found": 129,
       "kept": 10,
       "error": ""
     },
@@ -102,9 +102,9 @@
     {
       "company": "Visa",
       "platform": "workday",
-      "found": 35,
-      "kept": 30,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs"
     },
     {
       "company": "Intel",
@@ -123,9 +123,9 @@
     {
       "company": "PayPal",
       "platform": "workday",
-      "found": 44,
-      "kept": 8,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
     },
     {
       "company": "Mastercard",
@@ -137,16 +137,16 @@
     {
       "company": "HPE",
       "platform": "workday",
-      "found": 76,
-      "kept": 53,
-      "error": ""
+      "found": 0,
+      "kept": 0,
+      "error": "FetchError: http 429 for https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs"
     },
     {
       "company": "Autodesk",
       "platform": "workday",
-      "found": 2,
+      "found": 0,
       "kept": 0,
-      "error": ""
+      "error": "FetchError: http 429 for https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs"
     },
     {
       "company": "eBay",
@@ -165,7 +165,7 @@
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 682,
+      "found": 683,
       "kept": 12,
       "error": ""
     },
@@ -186,7 +186,7 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 431,
+      "found": 427,
       "kept": 6,
       "error": ""
     },
