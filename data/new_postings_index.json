@@ -1,17 +1,5 @@
 {
-  "generated": "2026-12-30T23:44:08+00:00",
+  "generated": "2026-12-31T06:43:45+00:00",
   "window_days": 2,
-  "postings": [
-    {
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
-      "location": "3 Locations",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
-      "source": "workday",
-      "posted": "Posted Yesterday",
-      "key": "salesforce_summer-2027-intern-product-management-enterprise-security_3-locations_b57a03",
-      "first_seen": "2026-12-29",
-      "suspicious": false
-    }
-  ]
+  "postings": []
 }

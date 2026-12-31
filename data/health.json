@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:44:08+00:00",
+  "generated": "2026-12-31T06:43:45+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -25,7 +25,7 @@
     {
       "company": "Jane Street",
       "platform": "greenhouse",
-      "found": 212,
+      "found": 213,
       "kept": 0,
       "error": ""
     },
@@ -39,7 +39,7 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 130,
+      "found": 127,
       "kept": 10,
       "error": ""
     },
@@ -158,14 +158,14 @@
     {
       "company": "Stripe",
       "platform": "greenhouse",
-      "found": 718,
+      "found": 717,
       "kept": 15,
       "error": ""
     },
     {
       "company": "Databricks",
       "platform": "greenhouse",
-      "found": 683,
+      "found": 684,
       "kept": 12,
       "error": ""
     },
@@ -186,7 +186,7 @@
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 432,
+      "found": 430,
       "kept": 6,
       "error": ""
     },
