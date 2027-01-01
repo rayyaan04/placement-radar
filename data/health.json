@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T23:42:19+00:00",
+  "generated": "2027-01-01T07:10:38+00:00",
   "sources": [
     {
       "company": "Anthropic",
@@ -39,7 +39,7 @@
     {
       "company": "Optiver",
       "platform": "greenhouse",
-      "found": 129,
+      "found": 125,
       "kept": 10,
       "error": ""
     },
@@ -179,14 +179,14 @@
     {
       "company": "DoorDash",
       "platform": "greenhouse",
-      "found": 393,
+      "found": 394,
       "kept": 10,
       "error": ""
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
-      "found": 427,
+      "found": 426,
       "kept": 6,
       "error": ""
     },
