@@ -1,28 +1,5 @@
 {
-  "generated": "2027-01-01T23:49:41+00:00",
+  "generated": "2027-01-02T06:41:43+00:00",
   "window_days": 2,
-  "postings": [
-    {
-      "company": "Intel",
-      "title": "Practical Engineering Student for Intel Kiryat Gat",
-      "location": "Israel, Kiryat-Gat",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289554",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago",
-      "key": "intel_practical-engineering-student-for-intel-kiryat-gat_israel_d4c0f7",
-      "first_seen": "2027-01-01",
-      "suspicious": false
-    },
-    {
-      "company": "Intel",
-      "title": "People and Training Programs Support Student - Kiryat Gat",
-      "location": "Israel, Kiryat-Gat",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Israel-Kiryat-Gat/People-and-Training-Programs-Support-Student---Kiryat-Gat_JR0290071",
-      "source": "workday",
-      "posted": "Posted 16 Days Ago",
-      "key": "intel_people-and-training-programs-support-student-kiryat-gat_israel_99da1d",
-      "first_seen": "2027-01-01",
-      "suspicious": false
-    }
-  ]
+  "postings": []
 }
